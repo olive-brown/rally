@@ -1,7 +1,7 @@
 <p align="center"><img alt="Rally logo" src="https://raw.githubusercontent.com/elastic/rally/master/docs/rally-logo.svg" width="350px"></p>
 
 <h1 align="center">Rally</h1>
-
+.
 Rally is the macrobenchmarking framework for Elasticsearch
 
 ## What is Rally?
