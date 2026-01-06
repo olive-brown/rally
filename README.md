@@ -6,7 +6,7 @@ Rally is the macrobenchmarking framework for Elasticsearch
 
 ## What is Rally?
 
-You want to benchmark Elasticsearch? Then Rally is for you. It can help you with the following tasks:
+You want to benchmark Elasticsearch? Then Rally is for you. It can help you with the following 
 
 * Setup and teardown of an Elasticsearch cluster for benchmarking
 * Management of benchmark data and specifications even across Elasticsearch versions
